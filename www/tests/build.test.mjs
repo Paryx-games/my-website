@@ -15,11 +15,13 @@ const hasUrl = (text, expected) =>
 
 test("the standalone projects page is removed while the homepage projects section remains", async () => {
   await assert.rejects(access(new URL("projects.html", output)), { code: "ENOENT" });
+  await assert.rejects(access(new URL("changelog.html", output)), { code: "ENOENT" });
   const html = await readFile(new URL("index.html", output), "utf8");
   assert.ok(html.includes('id="projects"'));
   assert.ok(html.includes('href="/#projects"'));
   const sitemap = await readFile(new URL("sitemap.xml", output), "utf8");
   assert.ok(!sitemap.includes("<loc>https://paryx.uk/projects</loc>"));
+  assert.ok(!sitemap.includes("/changelog"));
 });
 
 test("production and preview builds preserve all pages and their indexing policy", async () => {
@@ -27,7 +29,6 @@ test("production and preview builds preserve all pages and their indexing policy
     ["index.html", "https://paryx.uk/"],
     ["privacy-policy.html", "https://paryx.uk/privacy-policy"],
     ["portfolio.html", "https://paryx.uk/portfolio"],
-    ["changelog.html", "https://paryx.uk/changelog"],
     ["pc-specs.html", "https://paryx.uk/pc-specs"],
   ]) {
     const html = await readFile(new URL(page, output), "utf8");

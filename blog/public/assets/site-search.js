@@ -18,12 +18,6 @@ export const shortcuts = [
     keywords: 'roblox manager rust tools software code commits activity github repositories',
   },
   {
-    title: 'Project changelogs',
-    description: 'Release history and commits across my projects.',
-    url: 'https://paryx.uk/changelog',
-    keywords: 'releases changelog features breaking changes commits',
-  },
-  {
     title: 'PC specs',
     description: 'My PC hardware and setup.',
     url: 'https://paryx.uk/pc-specs',

@@ -18,7 +18,6 @@ const projectsApi = (server: ViteDevServer | PreviewServer) => {
     if (
       ![
         "/api/github-projects",
-        "/api/github-activity",
         "/api/github-contributions",
       ].includes(route || "")
     )
@@ -253,9 +252,6 @@ export default defineConfig(({ mode }) => {
           home: fileURLToPath(new URL("./index.html", import.meta.url)),
           portfolio: fileURLToPath(
             new URL("./portfolio.html", import.meta.url),
-          ),
-          changelog: fileURLToPath(
-            new URL("./changelog.html", import.meta.url),
           ),
           pcSpecs: fileURLToPath(new URL("./pc-specs.html", import.meta.url)),
           privacy: fileURLToPath(

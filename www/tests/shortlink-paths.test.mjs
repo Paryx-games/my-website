@@ -10,7 +10,6 @@ test('short links reserve www routes and allow the unused api root', () => {
   const manifest = createReservedShortLinkPaths([
     file('index.html'),
     file('portfolio.html'),
-    file('changelog.html'),
     directory('assets'),
     file('robots.txt'),
   ], {
@@ -22,10 +21,11 @@ test('short links reserve www routes and allow the unused api root', () => {
 
   assert.deepEqual(manifest, {
     allPathsReserved: false,
-    segments: ['assets', 'changelog', 'portfolio', 'projects'],
+    segments: ['assets', 'portfolio', 'projects'],
   });
   assert.equal(isShortLinkPathAvailable('api', manifest), true);
   assert.equal(isShortLinkPathAvailable('portfolio', manifest), false);
+  assert.equal(isShortLinkPathAvailable('changelog', manifest), true);
   assert.equal(isShortLinkPathAvailable('projects', manifest), false);
   assert.equal(isShortLinkPathAvailable('random1234', manifest), true);
 });
