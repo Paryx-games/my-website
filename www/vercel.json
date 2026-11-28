@@ -25,10 +25,6 @@
       "destination": "https://admin.paryx.uk/api/forms?resource=shortlinks&code=:code"
     },
     {
-      "source": "/projects/changelog",
-      "destination": "/changelog"
-    },
-    {
       "source": "/search-index.json",
       "destination": "https://blog.paryx.uk/search-index.json"
     }

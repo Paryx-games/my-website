@@ -15,10 +15,6 @@ const projectsApi = (server: ViteDevServer | PreviewServer) => {
       res.end();
       return;
     }
-    if (route === "/projects/changelog") {
-      req.url = req.url?.replace("/projects/changelog", "/changelog.html");
-      return next();
-    }
     if (
       ![
         "/api/github-projects",

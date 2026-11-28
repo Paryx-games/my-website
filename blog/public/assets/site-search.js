@@ -20,7 +20,7 @@ export const shortcuts = [
   {
     title: 'Project changelogs',
     description: 'Release history and commits across my projects.',
-    url: 'https://paryx.uk/projects/changelog',
+    url: 'https://paryx.uk/changelog',
     keywords: 'releases changelog features breaking changes commits',
   },
   {

@@ -15,7 +15,6 @@ test('short links reserve www routes and allow the unused api root', () => {
     file('robots.txt'),
   ], {
     rewrites: [
-      { source: '/projects/changelog', destination: '/changelog' },
       { source: '/:code([a-z0-9-]{1,32})', destination: 'https://admin.paryx.uk/api/shortlinks/resolve/:code' },
     ],
     redirects: [{ source: '/projects', destination: '/#projects' }],
