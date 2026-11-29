@@ -40,6 +40,7 @@
 #pc-specs .pc-terminal { font-size: 12px; }
 #pc-specs .pc-facts > div { grid-template-columns: 90px minmax(0, 1fr); }
 #pc-specs .home-pc-parts .repo { min-height: 128px; gap: 6px; padding: 12px 14px 18px; }
+#pc-specs .home-pc-parts .repo-languages { display: none; }
 #pc-specs .home-pc-parts .repo:hover, #pc-specs .home-pc-parts .repo:focus-within { border-color: var(--lang); }
 #pc-specs .home-pc-parts .repo:hover .repo-languages, #pc-specs .home-pc-parts .repo:focus-within .repo-languages { background: var(--lang); }
 #pc-specs .home-pc-parts .repo-origin-icon { color: var(--color-muted); }
