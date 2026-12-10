@@ -1,0 +1,10 @@
+- motherboard: ASUS ROG STRIX B850-E GAMING WIFI
+- chipset: AMD B850
+- BIOS: version 1066, AGESA 1.2.0.3e
+- CPU: AMD Ryzen 7 9800X3D, 8 cores / 16 threads, integrated Radeon graphics
+- GPU: MSI GeForce RTX 5070 Ti VENTUS 3X OC (GB203-200)
+- GPU interface: PCIe 5.0 x16
+- RAM: 32GB Kingston DDR5-6000, 2 × 16GB
+- SSD: WD_BLACK SN850X 2TB, PCIe 4.0 x4
+- Ethernet: Realtek RTL8126 5GbE
+- Wi-Fi: MediaTek Wi-Fi 7
